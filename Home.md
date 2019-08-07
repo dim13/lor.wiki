@@ -1,1 +1,1 @@
-Welcome to the lorwiki wiki!
+# Welcome to the lorwiki wiki!
