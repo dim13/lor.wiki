@@ -122,7 +122,7 @@ SSD-диска не являются оправданными.
 виндов подойдёт FAT32. Для Linux-EXT2. Забудте про NTFS EXT3 и
 Reiser
 
-![Таблица](images/eeepcmemorywear.png)[^1]: <http://eee-pc.ru/wiki/_media/eeepcmemorywear.png?cache=cache>
+![Таблица](images/eeepcmemorywear.png)[1]
 
 Автор в своих расчётах основывается на том, что приблизительное
 количество циклов перезаписи чипов **MLC NAND** 100-200 тысяч
@@ -134,7 +134,7 @@ Reiser
 гарантируют до 10 тысяч циклов. То есть, полученная цифра в **25
 лет** будет в 10 раз меньше - **2,5 года**. Кроме того, опыт автора с
 убитыми журналом секторами говорит о том, что эти ячейки вышли из строя
-достаточно быстро, никак не за 100 тыс. раз записи.[^2]: <http://eee-pc.ru/wiki/лимит_записи_ssd>
+достаточно быстро, никак не за 100 тыс. раз записи.[2]
 
 ## Asus EeePC 1000H
 
@@ -178,5 +178,5 @@ GRUB_CMDLINE_LINUX_DEFAULT в файле /etc/default/grub и update-grub2)
   - <http://www.eeeuser.com/> - портал пользователей Eeepc
 
 
-1.  <http://eee-pc.ru/wiki/_media/eeepcmemorywear.png?cache=cache>
-2.  <http://eee-pc.ru/wiki/лимит_записи_ssd>
+[1]: http://eee-pc.ru/wiki/_media/eeepcmemorywear.png
+[2]: http://eee-pc.ru/wiki/лимит_записи_ssd
