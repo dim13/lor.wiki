@@ -57,14 +57,14 @@ FIDO](http://groups.google.ru/group/fido7.ru.linux/msg/6ec25f8a0acba63e)
     нужно было вводить при каждом постинге сообщения (ник
     запоминался в cookie)\[12\].
     [fagot](http://www.linux.org.ru/people/fagot/profile) добавил [LOR
-    FAQ](Lor-faq) v1.0\[13\]
+    FAQ](LOR-FAQ) v1.0\[13\]
 
 ### 2005 год
 
   - 18 июля: количество сообщений достигло 1 млн\[14\].
   - июль: замена Red Hat Linux 9 на Fedora Core 4. Сайт недоступен
     несколько дней из-за рассыпавшегося жёсткого диска.
-  - сентябрь: новая версия [LOR FAQ](Lor-faq)\[15\]
+  - сентябрь: новая версия [LOR FAQ](LOR-FAQ)\[15\]
 
 ### 2006 год
 
