@@ -122,7 +122,7 @@ SSD-диска не являются оправданными.
 виндов подойдёт FAT32. Для Linux-EXT2. Забудте про NTFS EXT3 и
 Reiser
 
-[Таблица](http://eee-pc.ru/wiki/_media/eeepcmemorywear.png?cache=cache)\[1\]
+![Таблица](images/eeepcmemorywear.png)\[1\]
 
 Автор в своих расчётах основывается на том, что приблизительное
 количество циклов перезаписи чипов **MLC NAND** 100-200 тысяч
@@ -178,5 +178,5 @@ GRUB_CMDLINE_LINUX_DEFAULT в файле /etc/default/grub и update-grub2)
   - <http://www.eeeuser.com/> - портал пользователей Eeepc
 
 
-1.  Сделать таблицу в текстовом виде
+1.  <http://eee-pc.ru/wiki/_media/eeepcmemorywear.png?cache=cache>
 2.  <http://eee-pc.ru/wiki/лимит_записи_ssd>
