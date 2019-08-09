@@ -64,7 +64,7 @@ softraid(4)](http://blog.cochard.me/2012/03/openbsd-51-installation-on-sofraid4.
     unset cons
 
 и если в wsconsctl.conf не был указан keyboard.map, то сюда же надо
-добавить **wsconsctl -w keyboard.map+="keycode 157=Mode_Lock"**. А
+добавить `wsconsctl -w keyboard.map+="keycode 157=Mode_Lock"`. А
 можно добавить и туда и туда
 
 ### X11
@@ -104,7 +104,7 @@ softraid(4)](http://blog.cochard.me/2012/03/openbsd-51-installation-on-sofraid4.
     10.0.0.1
 
 Чтобы применить все изменения на лету без перезагрузки достаточно
-запустить **sh /etc/netstart имя_интерфейса**
+запустить `sh /etc/netstart имя_интерфейса`
 
 ### IPv6 как клиент
 
@@ -131,7 +131,7 @@ softraid(4)](http://blog.cochard.me/2012/03/openbsd-51-installation-on-sofraid4.
 
     $ ping6 ipv6.google.com
 
-**Пометка** для тех, кто хостится у Hetzner: у них слегка странная
+`Пометка` для тех, кто хостится у Hetzner: у них слегка странная
 конфигурация — gateway находится в другой подсети (/59). Поэтому
 prefixlen в hostname.if надо указывать не 64, а 59. (*quick and dirty
 fix\!*) Это касается и других BSD и Linux. →
@@ -218,7 +218,7 @@ PKG_PATH:
 
     # pkg_add -i package_name
 
-Ключ **-i** - интерактивная установка, в случае неопределённости
+Ключ `-i` - интерактивная установка, в случае неопределённости
 (например у пакета несколько
 [flavors](http://www.openbsd.org/cgi-bin/man.cgi?query=ports#FLAVORS))
 будет запрошена помощь пользователя.
@@ -250,7 +250,7 @@ PKG_PATH:
     pkg_delete -a
 
 Есть так же пакет с псевдографическим интерфейсом к пакетам:
-[**pkg_mgr**](http://ports.su/sysutils/pkg_mgr) и два Web-интерфейса:
+[pkg_mgr](http://ports.su/sysutils/pkg_mgr) и два Web-интерфейса:
 <http://www.openports.se/> и <http://ports.su/> для поиска и просмотра
 пакетов ([подробнее о сайтах
 пакетов](http://www.linux.org.ru/news/bsd/9132500)).
@@ -283,7 +283,7 @@ PKG_PATH:
 [/etc/daily](http://www.openbsd.org/cgi-bin/man.cgi?query=daily),
 [/etc/weekly](http://www.openbsd.org/cgi-bin/man.cgi?query=weekly) и
 [/etc/monthly](http://www.openbsd.org/cgi-bin/man.cgi?query=mounthly) —
-имена файлов с локальными модификациями получают суффикс **.local**
+имена файлов с локальными модификациями получают суффикс `.local`
 
 ## Пересборка ядра
 
@@ -351,7 +351,7 @@ English](http://blather.michaelwlucas.com/archives/543)
     $ mixerctl outputs.master=130,130
     outputs.master: 126,126 -> 130,130
 
-В портах так же имеется интерфейс на curses: **cmixer**.
+В портах так же имеется интерфейс на curses: `cmixer`.
 
 На ноутбуках при подключении наушников звук может продолжать идти из
 колонок. Лечится это так:
@@ -377,7 +377,7 @@ English](http://blather.michaelwlucas.com/archives/543)
 
 Для этого следует на машине с колонками запустить
 [sndiod(1)](http://www.openbsd.org/cgi-bin/man.cgi?query=sndiod) с
-параметром **-L-**:
+параметром `-L-`:
 
     # cat <<EOF>> /etc/rc.conf.local
     sndiod_flags="-L-"
@@ -400,12 +400,12 @@ English](http://blather.michaelwlucas.com/archives/543)
     apmd_flags="-A"
     EOF
 
-**-A** - автоматическое управление частотой в зависимости от нагрузки,
-**-C** - максимальное энергосбережение
+- `-A` - автоматическое управление частотой в зависимости от нагрузки,
+- `-C` - максимальное энергосбережение
 
-В ждущий режим (suspend-to-ram) система отправляется командой **apm -z**
-или просто **zzz**. Спящий режим (suspend-to-disk) поддерживается с
-версии 5.2 командой **ZZZ**.
+В ждущий режим (suspend-to-ram) система отправляется командой `apm -z`
+или просто `zzz`. Спящий режим (suspend-to-disk) поддерживается с
+версии 5.2 командой `ZZZ`.
 
 Для того, чтобы ноутбук автоматически засыпал при закрытии крышки,
 следует включить в
@@ -446,8 +446,8 @@ hotplugd:
             ;;
     esac
 
-разумеется вместо **artem** подставить свое имя пользователя. И не
-забыть сделать файл исполняемым - **chmod +x /etc/hotplug/attach**
+разумеется вместо `artem` подставить свое имя пользователя. И не
+забыть сделать файл исполняемым - `chmod +x /etc/hotplug/attach`
 
 Теперь можно вставлять флешку и проверять. По умолчанию все монтируется
 в /vol/МЕТКА_ТОМА
@@ -455,15 +455,15 @@ hotplugd:
 ## Разное
 
   - Чтобы научить ls выводить все в цвете нужен пакет fileutils и
-    соответствующие алиас - **alias ls="gls --color"**. Готовый
+    соответствующие алиас - `alias ls="gls --color"`. Готовый
     файл раскраски для gls можно взять
     [тут](http://openbsd.ru/files/etc/DIR_COLORS). Можно также
     воспользоваться пакетом colorls.
-  - Умолчальный тип тепминала **vt220**, чтобы консоль стала цветной
-    следует установить **export TERM=wsvt25**
+  - Умолчальный тип тепминала `vt220`, чтобы консоль стала цветной
+    следует установить `export TERM=wsvt25`
   - Чтобы кнопка Delete в xterm работала именно как Del, а не Backspace
-    в .Xdefaults понадобится такая строчка - **XTerm\*deleteIsDEL:
-    false**
+    в .Xdefaults понадобится такая строчка - `XTerm\*deleteIsDEL:
+    false`
   - xsetbg почему-то не дружит с композитингом - при запуске xcompmgr
     теряется wallpaper. С feh же все нормально
 
