@@ -1,1 +1,1 @@
-test footer
+All contents copyright of the author. © 2007-2015
