@@ -1,1 +1,4 @@
-test sidebar
+* [Главная](http://www.linux.org.ru/)
+* [Стартовая Страница](Home)
+* [L.O.R. FAQ](lor-faq)
+* [Поиск](http://www.linux.org.ru/search.jsp)
