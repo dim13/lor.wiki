@@ -1,1 +1,1 @@
-All contents copyright of the author. © 2007-2015
+All rights belong to their respective owners © 2007-2015
