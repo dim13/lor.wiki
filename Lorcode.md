@@ -67,14 +67,14 @@
 
 Пример:
 
-` [list]`
-` [*] one`
-` [*] two`
-` [*] [list] `
-`   [*] three-one`
-`   [*] three-two`
-`   [/list]`
-` [/list]`
+    [list]
+    [*] one
+    [*] two
+    [*] [list]
+      [*] three-one
+      [*] three-two
+      [/list]
+    [/list]
 
 отобразится примерно так:
 
